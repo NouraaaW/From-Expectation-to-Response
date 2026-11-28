@@ -1,4 +1,4 @@
-# Mistral-7B — Joint Dialogue Classification
+# Mistral-7B | Joint Dialogue Classification
 
 This folder contains the **Mistral-7B fine-tuning experiments** for *From Expectation to Response: Labeling and Classifying Fulfillment in Everyday Conversations*. The model is trained to predict three conversational labels from the final consensus-annotated DailyDialog dataset.
 
